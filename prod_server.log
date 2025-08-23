@@ -1,0 +1,5 @@
+
+> news-app@0.1.0 start
+> ./node_modules/.bin/next start
+
+sh: 1: ./node_modules/.bin/next: not found
